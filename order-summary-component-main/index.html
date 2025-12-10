@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Frontend Mentor | Order summary card</title>
+  </head>
+  <body
+    class="font-redhatdisplay p-[0] m-[0] box-boarder flex items-center justify-center flex-col gap-[30px] h-screen bg-blue-100 relative p-[20px]"
+  >
+    <main class="rounded-3xl bg-white max-w-sm">
+      <img
+        src="images/pattern-background-desktop.svg"
+        alt="pattern-background-desktop"
+        class="absolute top-[0] left-[0] w-full z-[-1] h-[40vh] max-w-[400px]:hidden"
+      />
+      <div>
+        <img
+          src="images/illustration-hero.svg"
+          alt="illustration-hero"
+          class="w-full rounded-t-3xl"
+        />
+      </div>
+      <div class="p-[20px]">
+        <h1 class="text-blue-950 font-bold text-2xl m-[16px] text-center">
+          Order Summary
+        </h1>
+
+        <p class="text-center font-medium text-gray-600 text-base m-[16px]">
+          You can now listen to millions of song, audiobooks, and podcasts on
+          any device anywhere you like!
+        </p>
+
+        <div
+          class="flex items-center justify-between p-[16px] bg-blue-50 rounded-xl mb-[20px] w-full m-auto"
+        >
+          <div class="flex items-center gap-[16px]">
+            <img src="images/icon-music.svg" alt="icon-music" />
+            <div>
+              <h2 class="text-blue-950 text-base font-bold">Annual Plan</h2>
+              <span class="text-gray-600 text-base font-medium"
+                >&dollar;59.99/year</span
+              >
+            </div>
+          </div>
+          <a
+            href="#"
+            class="text-blue-700 font-medium underline hover:font-bold underline-offset-[2px]"
+            >Change</a
+          >
+        </div>
+
+        <div class="flex items-center flex-col justify-center gap-[16px]">
+          <button
+            class="cursor-pointer bg-blue-700 w-full p-[10px] font-medium text-white rounded-lg hover:font-bold shadow-[0px_10px_18px_rgba(56,41,224,0.3)]"
+          >
+            Proceed to Payment
+          </button>
+          <button
+            class="cursor-pointer font-bold text-gray-600 pb-[20px] hover:font-black"
+          >
+            Cancel Order
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <div class="text-center text-xs">
+      Challenge by
+      <a
+        href="https://www.frontendmentor.io?ref=challenge"
+        target="_blank"
+        class="text-blue-700"
+        >Frontend Mentor</a
+      >. Coded by
+      <a
+        href="https://www.frontendmentor.io/profile/mosesbases"
+        class="text-blue-700"
+        >Mosesbases</a
+      >.
+    </div>
+  </body>
+</html>
